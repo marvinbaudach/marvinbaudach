@@ -1,11 +1,11 @@
 # Marvin Baudach
 
-**AI Software Engineer** · Biberist SO, Switzerland
+**Software Engineer** · Biberist SO, Switzerland
 
 > **Open to new roles · remote or hybrid in Switzerland**
 
-I build software with coding agents. Each change is specified before it is
-written, tested before it is merged, and checked by gates that run in CI.
+I build software that is specified before it is written, tested before it is
+merged, and checked by gates that run in CI.
 
 ## Selected work
 
